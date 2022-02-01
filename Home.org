@@ -1,0 +1,7 @@
+* E-porra
+** Integrantes
+
+|Nombre|Correo|
+|John Alexander Arias Ariza |ja.ariasa1@uniandes.edu.co|
+|compañero 2| hmm@uniandes.edu.co|
+
