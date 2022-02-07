@@ -3,5 +3,5 @@
 
 |Nombre|Correo|
 |John Alexander Arias Ariza |ja.ariasa1@uniandes.edu.co|
-|compañero 2| hmm@uniandes.edu.co|
+|John Alexander Gutierrez Lizarazo| j.gutierrezl@uniandes.edu.co|
 
