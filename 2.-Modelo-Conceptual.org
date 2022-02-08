@@ -1,7 +1,0 @@
-** Diagrama de clases
-
-** Glosario de términos
-|Concepto|Descripción|Observaciones|
-|Cuota|valor a pagar ejemplo| se calcula Cuota = probabilidad / 1- probabilidad|
-
-
