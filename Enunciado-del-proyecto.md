@@ -12,10 +12,12 @@ Método para calcular las ganancias
 
 Los apostadores que no acertaron al ganador no obtienen ganancias alguna de su apuesta. Las ganancias de los apostadores que adivinaron el ganador se determinan a partir de la cuota. La cuota se calcula usando la siguiente fórmula:
 
+![image](https://user-images.githubusercontent.com/98775880/152908381-a62fdd5a-6276-4b8f-b04d-8430b4310a3d.png)
 
 
 Donde la probabilidad es un valor entre 0 y 1 que representa la probabilidad de ganar del competidor. Para calcular la ganancia de un apostador se aplica la siguiente fórmula:
 
+![image](https://user-images.githubusercontent.com/98775880/152908479-d0ab165d-901a-4703-949b-c446290a57c8.png)
 
 
 La ganancia de la casa corresponde a la suma de todas las apuestas menos el total pagado a los apostadores que acertaron el ganador por concepto de sus ganancias. Un valor negativo de ganancia de la casa indica que la casa debe colocar dinero adicional para cubrir el total a pagar en las apuestas ganadoras, es decir la casa pierde dinero.
@@ -25,11 +27,12 @@ La aplicación que se va a desarrollar es una aplicación muy sencilla, mono usu
 
 Las tecnologías que se utilizarán para desarrollar el proyecto son: Python como lenguaje de programación, GIT para el control de versiones, SQLite y SQLAlchemy para la base de datos. Para el desarrollo del proyecto se cuenta con la siguiente infraestructura:
 
-Elemento	Herramienta
-Base de datos	SQLite
-Framework ORM para Python	SQLAlchemy
-Lenguaje de programación	Python
-Manejador de versiones	Git
-Repositorio remoto	Github
-Manejador de IC	Github
-Kanban de planeación	Github
+| Elemento | Herramienta |
+| -------- | ----------- |
+| Base de datos | SQLite |
+| Framework ORM para Python | SQLAlchemy |
+| Lenguaje de programación | Python |
+| Manejador de versiones | Git |
+| Repositorio remoto | Github |
+| Manejador de IC | Github |
+| Kanban de planeación | Github | 
