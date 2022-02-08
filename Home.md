@@ -1,5 +1,5 @@
 
-## **Diagrama de clases**
+## **Integrantes**
 
 | Nombre | Correo |
 | ------ | ------ |
